@@ -1,5 +1,7 @@
 # الشبكات المستوى التالت
 
+النسخة الإنجليزية: [networking-level-three-en](https://github.com/ahmed-diaa1/networking-level-three-en)  
+
 ده المستوى التالت بعد [المستوى التاني](https://github.com/ahmed-diaa1/networking-level-two)  
 اللي هناك قاس الاتصال من بره  
 واللي هنا بيدخل جوه المصافحة والعدادات والقياس المتكرر والجلسة  
